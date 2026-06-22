@@ -1,0 +1,170 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+/* NAV */
+header {
+  background: #1A3C5E;
+  color: white;
+  padding: 20px;
+}
+
+.search-bar input {
+  padding: 8px;
+}
+
+.search-bar button {
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.search-bar button:hover {
+  background: #2E86AB;
+  color: white;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  padding: 15px;
+}
+
+#city-input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+}
+
+/* Button */
+.btn {
+  background: #2E86AB;  
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 14px;
+}
+
+.btn:hover {
+  background: #256d8d;
+  color:red
+}
+
+
+/* HERO */
+.hero {
+  background: #2E86AB;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+#city-name {
+  font-size: 2rem;
+  margin: 10px 0;
+}
+
+#temperature {
+  font-size: 4rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+#description {
+  opacity: 0.9;
+}
+
+/* STATUS */
+.status {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: white;
+  margin: 15px;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.status div {
+  padding: 20px;
+  text-align: center;
+  border-right: 1px solid #ddd;
+}
+
+.status div:last-child {
+  border-right: none;
+}
+
+/* FORECAST */
+.forecast {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: white;
+  padding: 20px;
+}
+
+.forecast-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border: 1px solid #e1e8ee;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
+
+.forecast-row:hover {
+  background: #f3f7fa;
+  transform: translateX(2px);
+}
+
+.forecast-day {
+  font-weight: bold;
+  flex: 1;
+  text-align: left;
+}
+
+.forecast-icon {
+  font-size: 1.4rem;
+  flex: 1;
+  text-align: center;
+}
+
+.forecast-temps {
+  flex: 1;
+  text-align: right;
+}
+
+.forecast-high {
+  font-weight: bold;
+}
+
+.forecast-low {
+  display: block;
+  color: #8a97a3;
+  font-size: 0.85rem;
+}
+
+/* LOADING + ERROR */
+#error {
+  color: red;
+}
+
+#loading {
+  color: #1A3C5E;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .status, .forecast {
+    flex-direction: column;
+  }
+}
